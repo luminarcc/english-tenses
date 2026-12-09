@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по всем 12 временам - Навигатор</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="container">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="tenses.html" class="nav-link">Времена</a></li>
+                    <li><a href="test.html" class="nav-link active">Тест</a></li>
+                </ul>
+            </nav>
+
+            <div class="page-header-content">
+                <h1 class="page-title">Тест по всем 12 временам</h1>
+                <p class="page-subtitle">Ответь на 12 вопросов по разным временам английского и посмотри, какой ты котик: от котенка-новичка до котика-англичанина.</p>
+
+                <div class="progress-wrap">
+                    <div class="progress-info">
+                        <span>Прогресс теста</span>
+                        <span id="progress-text">0 из 12</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container test-container">
+
+            <div class="quiz-list" id="quiz-list"></div>
+
+            <div class="result-box hidden" id="result-box">
+                <img src="img/cat-english.png" alt="Котик" class="result-cat-photo" id="result-img">
+                <h2 class="result-rank" id="result-rank">Котик-англичанин</h2>
+                <p class="result-score" id="result-score">Твой результат: 12 из 12</p>
+                <p class="result-comment" id="result-comment"></p>
+
+                <div class="review-block hidden" id="review-block">
+                    <h3>Лапки запутались в этих временах - повтори их:</h3>
+                    <ul class="review-list" id="review-list"></ul>
+                </div>
+
+                <div class="result-actions">
+                    <button class="btn btn-primary" id="restart-btn">Пройти тест заново</button>
+                    <a href="tenses.html" class="btn btn-purple">Открыть шпаргалку</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <nav class="nav footer-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="tenses.html" class="nav-link">Времена</a></li>
+                    <li><a href="test.html" class="nav-link">Тест</a></li>
+                </ul>
+            </nav>
+            <p class="copyright">© 2026 Даша, 3 курс | Последнее обновление: декабрь 2026 | Материалы можно использовать в учебных целях со ссылкой на сайт.</p>
+        </div>
+    </footer>
+
+    <script>
+        var filterButtons = document.querySelectorAll('.filter-btn[data-filter]');
+var tenseGroups = document.querySelectorAll('.tense-group');
+
+if (filterButtons.length > 0) {
+    for (var i = 0; i < filterButtons.length; i++) {
+        filterButtons[i].addEventListener('click', function() {
+            for (var j = 0; j < filterButtons.length; j++) {
+                filterButtons[j].classList.remove('active');
+            }
+            this.classList.add('active');
+
+            var selected = this.getAttribute('data-filter');
+
+            for (var k = 0; k < tenseGroups.length; k++) {
+                if (selected === 'all' || tenseGroups[k].getAttribute('data-group') === selected) {
+                    tenseGroups[k].style.display = 'block';
+                } else {
+                    tenseGroups[k].style.display = 'none';
+                }
+            }
+        });
+    }
+}
+
+var quizList = document.getElementById('quiz-list');
+
+if (quizList) {
+    var questions = [
+        {
+            tense: 'Present Simple',
+            text: '1. My cat ___ on my keyboard every morning.',
+            options: ['sleeps', 'is sleeping', 'slept'],
+            correct: 0,
+            hint: 'Слово every morning показывает регулярное действие, поэтому нужен Present Simple.'
+        },
+        {
+            tense: 'Past Simple',
+            text: '2. He ___ my favorite mug yesterday.',
+            options: ['breaks', 'broke', 'has broken'],
+            correct: 1,
+            hint: 'Есть точное время в прошлом (yesterday), используем Past Simple.'
+        },
+        {
+            tense: 'Future Simple',
+            text: "3. Don't leave the fish on the table, the cat ___ it!",
+            options: ['steals', 'will steal', 'is stealing'],
+            correct: 1,
+            hint: 'Спонтанное предсказание о будущем - подходит Future Simple.'
+        },
+        {
+            tense: 'Present Continuous',
+            text: '4. Look! The kitten ___ inside the shopping bag right now.',
+            options: ['hides', 'hid', 'is hiding'],
+            correct: 2,
+            hint: 'Слова Look! и right now указывают на действие прямо сейчас (Present Continuous).'
+        },
+        {
+            tense: 'Past Continuous',
+            text: '5. My cat ___ around the flat at 3 am last night.',
+            options: ['was running', 'ran', 'has run'],
+            correct: 0,
+            hint: 'Действие длилось в конкретный момент в прошлом (at 3 am), нужен Past Continuous.'
+        },
+        {
+            tense: 'Future Continuous',
+            text: '6. This time next week he ___ on the balcony in the sun.',
+            options: ['will sleep', 'will be sleeping', 'sleeps'],
+            correct: 1,
+            hint: 'Маркер this time next week показывает процесс в будущем (Future Continuous).'
+        },
+        {
+            tense: 'Present Perfect',
+            text: '7. Oh no, the cat ___ the new sofa!',
+            options: ['scratched', 'has scratched', 'scratches'],
+            correct: 1,
+            hint: 'Важен результат прямо сейчас, время не указано - это Present Perfect.'
+        },
+        {
+            tense: 'Past Perfect',
+            text: '8. By the time I returned, the cat ___ over the flower pot.',
+            options: ['knocked', 'has knocked', 'had knocked'],
+            correct: 2,
+            hint: 'Одно действие случилось раньше другого в прошлом, поэтому ставим Past Perfect.'
+        },
+        {
+            tense: 'Future Perfect',
+            text: '9. By next month, our kitten ___ into a big cat.',
+            options: ['will have grown', 'will grow', 'is growing'],
+            correct: 0,
+            hint: 'Предлог by (к какому-то моменту в будущем) - маркер Future Perfect.'
+        },
+        {
+            tense: 'Present Perfect Continuous',
+            text: '10. My cat ___ at the wall for ten minutes already.',
+            options: ['stares', 'has been staring', 'is staring'],
+            correct: 1,
+            hint: 'Действие началось 10 минут назад и все еще идет - нужен Present Perfect Continuous.'
+        },
+        {
+            tense: 'Past Perfect Continuous',
+            text: '11. His paws were dirty because he ___ in the flower pot.',
+            options: ['had been digging', 'dug', 'was digging'],
+            correct: 0,
+            hint: 'Длительное действие в прошлом до другого момента в прошлом - Past Perfect Continuous.'
+        },
+        {
+            tense: 'Future Perfect Continuous',
+            text: '12. By 6 pm, the cat ___ for five hours straight.',
+            options: ['will sleep', 'will have slept', 'will have been sleeping'],
+            correct: 2,
+            hint: 'Указана и точка в будущем (by 6 pm), и длительность (for five hours) - Future Perfect Continuous.'
+        }
+    ];
+
+    var progressText = document.getElementById('progress-text');
+    var progressFill = document.getElementById('progress-fill');
+    var resultBox = document.getElementById('result-box');
+    var resultRank = document.getElementById('result-rank');
+    var resultScore = document.getElementById('result-score');
+    var resultComment = document.getElementById('result-comment');
+    var reviewBlock = document.getElementById('review-block');
+    var reviewList = document.getElementById('review-list');
+    var restartBtn = document.getElementById('restart-btn');
+
+    var answeredCount = 0;
+    var score = 0;
+    var wrongTenses = [];
+
+    function renderQuiz() {
+        quizList.innerHTML = '';
+        resultBox.classList.add('hidden');
+        reviewBlock.classList.add('hidden');
+        reviewList.innerHTML = '';
+        answeredCount = 0;
+        score = 0;
+        wrongTenses = [];
+        updateProgress();
+
+        for (var i = 0; i < questions.length; i++) {
+            createQuestionCard(questions[i]);
+        }
+    }
+
+    function createQuestionCard(q) {
+        var card = document.createElement('div');
+        card.className = 'question-card';
+
+        var title = document.createElement('div');
+        title.className = 'question-text';
+        title.textContent = q.text;
+        card.appendChild(title);
+
+        var grid = document.createElement('div');
+        grid.className = 'options-grid';
+
+        var feedback = document.createElement('div');
+        feedback.className = 'feedback hidden';
+
+        for (var j = 0; j < q.options.length; j++) {
+            var btn = document.createElement('button');
+            btn.className = 'option-btn';
+            btn.textContent = q.options[j];
+            btn.setAttribute('data-idx', j);
+
+            btn.addEventListener('click', function() {
+                handleAnswer(this, grid, feedback, q);
+            });
+
+            grid.appendChild(btn);
+        }
+
+        card.appendChild(grid);
+        card.appendChild(feedback);
+        quizList.appendChild(card);
+    }
+
+    function handleAnswer(selectedBtn, grid, feedback, q) {
+        var buttons = grid.querySelectorAll('.option-btn');
+        var chosen = Number(selectedBtn.getAttribute('data-idx'));
+
+        for (var i = 0; i < buttons.length; i++) {
+            buttons[i].disabled = true;
+        }
+
+        if (chosen === q.correct) {
+            selectedBtn.classList.add('is-correct');
+            feedback.className = 'feedback ok';
+            feedback.textContent = 'Верно! ' + q.hint;
+            score++;
+        } else {
+            selectedBtn.classList.add('is-wrong');
+            buttons[q.correct].classList.add('is-correct');
+            feedback.className = 'feedback err';
+            feedback.textContent = 'Не совсем так. ' + q.hint;
+
+            if (wrongTenses.indexOf(q.tense) === -1) {
+                wrongTenses.push(q.tense);
+            }
+        }
+
+        answeredCount++;
+        updateProgress();
+
+        if (answeredCount === questions.length) {
+            showResult();
+        }
+    }
+
+    function updateProgress() {
+        progressText.textContent = answeredCount + ' из ' + questions.length;
+        var percent = (answeredCount / questions.length) * 100;
+        progressFill.style.width = percent + '%';
+    }
+
+    function showResult() {
+        resultBox.classList.remove('hidden');
+        resultScore.textContent = 'Твой результат: ' + score + ' из ' + questions.length;
+
+        if (score >= 10) {
+            resultRank.textContent = 'Котик-англичанин';
+            resultComment.textContent = 'Отличный результат! Ты уверенно разбираешься во всех временах и не путаешься в формах.';
+        } else if (score >= 6) {
+            resultRank.textContent = 'Любопытный котик';
+            resultComment.textContent = 'Хорошая база уже есть, но в паре сложных времен лапки еще путаются. Загляни в шпаргалку!';
+        } else {
+            resultRank.textContent = 'Котенок-новичок';
+            resultComment.textContent = 'Пока времена кажутся запутанными, но это нормально. Открой таблицу на странице теории и попробуй еще раз.';
+        }
+
+        if (wrongTenses.length > 0) {
+            reviewBlock.classList.remove('hidden');
+            for (var i = 0; i < wrongTenses.length; i++) {
+                var li = document.createElement('li');
+                li.textContent = wrongTenses[i];
+                reviewList.appendChild(li);
+            }
+        }
+
+        resultBox.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    restartBtn.addEventListener('click', function() {
+        renderQuiz();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    renderQuiz();
+}
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Все времена английского языка с котиками</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="container">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="tenses.html" class="nav-link active">Времена</a></li>
+                    <li><a href="test.html" class="nav-link">Тест</a></li>
+                </ul>
+            </nav>
+
+            <div class="page-header-content">
+                <h1 class="page-title">Все времена английского языка с котиками</h1>
+                <p class="page-subtitle">Разбираем все 12 времен по группам на простых примерах, а внизу страницы есть общая таблица-шпаргалка.</p>
+
+                <div class="filter-bar">
+                    <button class="filter-btn active" data-filter="all">Все 12 времен</button>
+                    <button class="filter-btn" data-filter="simple">Simple</button>
+                    <button class="filter-btn" data-filter="continuous">Continuous</button>
+                    <button class="filter-btn" data-filter="perfect">Perfect</button>
+                    <button class="filter-btn" data-filter="perfect-continuous">Perfect Continuous</button>
+                    <a href="#summary-table" class="filter-btn filter-btn-jump">К таблице</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+
+            <section class="tense-group" data-group="simple">
+                <h2 class="group-title">Simple (Простые времена)</h2>
+                <div class="tenses-grid">
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">1 / Настоящее простое</span>
+                            <h3>Present Simple</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + V1 (he/she/it + V-s)</div>
+                        <p class="tense-rule"><strong>Правило:</strong> регулярные действия, факты, привычки.</p>
+                        <p class="markers"><strong>Маркеры:</strong> always, usually, often, sometimes, every day, never.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>My cat <strong>sleeps</strong> on my keyboard every morning. - <span>Мой кот спит на моей клавиатуре каждое утро.</span></li>
+                                <li>Cats <strong>love</strong> cardboard boxes more than expensive toys. - <span>Коты любят картонные коробки больше, чем дорогие игрушки.</span></li>
+                                <li>I <strong>feed</strong> my cat twice a day. - <span>Я кормлю своего кота два раза в день.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">2 / Прошедшее простое</span>
+                            <h3>Past Simple</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + V2 (или V-ed)</div>
+                        <p class="tense-rule"><strong>Правило:</strong> завершенное действие в прошлом.</p>
+                        <p class="markers"><strong>Маркеры:</strong> yesterday, last week, ago, in 2020.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>My cat <strong>broke</strong> my favorite mug yesterday. - <span>Мой кот разбил мою любимую кружку вчера.</span></li>
+                                <li>We <strong>adopted</strong> this kitten two years ago. - <span>Мы взяли этого котенка два года назад.</span></li>
+                                <li>He <strong>chased</strong> a laser dot for twenty minutes last night. - <span>Прошлым вечером он двадцать минут гонялся за лазерной точкой.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">3 / Будущее простое</span>
+                            <h3>Future Simple</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + will + V1</div>
+                        <p class="tense-rule"><strong>Правило:</strong> спонтанное решение или предсказание о будущем.</p>
+                        <p class="markers"><strong>Маркеры:</strong> tomorrow, next week, in the future, soon.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>I think my cat <strong>will wake</strong> me up at 5 am tomorrow. - <span>Думаю, завтра кот разбудит меня в 5 утра.</span></li>
+                                <li>We <strong>will buy</strong> a new scratching post next week. - <span>На следующей неделе мы купим новую когтеточку.</span></li>
+                                <li>Don't leave the fish on the table, he <strong>will steal</strong> it. - <span>Не оставляй рыбу на столе, он ее стащит.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="tense-group" data-group="continuous">
+                <h2 class="group-title">Continuous (Продолженные времена)</h2>
+                <div class="tenses-grid">
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">4 / Настоящее продолженное</span>
+                            <h3>Present Continuous</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + am/is/are + V-ing</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие происходит прямо сейчас.</p>
+                        <p class="markers"><strong>Маркеры:</strong> now, right now, at the moment, Look!</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>Look! The cat <strong>is hiding</strong> inside the shopping bag. - <span>Смотри! Кот прячется внутри пакета с покупками.</span></li>
+                                <li>My cat <strong>is purring</strong> loudly on my lap right now. - <span>Прямо сейчас мой кот громко мурчит у меня на коленях.</span></li>
+                                <li>We <strong>are trying</strong> to trim his claws at the moment. - <span>В данный момент мы пытаемся подстричь ему когти.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">5 / Прошедшее продолженное</span>
+                            <h3>Past Continuous</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + was/were + V-ing</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие длилось в определенный момент в прошлом.</p>
+                        <p class="markers"><strong>Маркеры:</strong> at 5 pm yesterday, while, when.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>My cat <strong>was running</strong> around the flat at 3 am. - <span>Мой кот носился по квартире в 3 часа ночи.</span></li>
+                                <li>He <strong>was watching</strong> birds outside when I came into the room. - <span>Он смотрел на птиц за окном, когда я зашла в комнату.</span></li>
+                                <li>While I <strong>was doing</strong> my homework, the cat was sitting on my notebook. - <span>Пока я делала домашку, кот сидел на моей тетради.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">6 / Будущее продолженное</span>
+                            <h3>Future Continuous</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + will be + V-ing</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие будет длиться в определенный момент в будущем.</p>
+                        <p class="markers"><strong>Маркеры:</strong> at 5 pm tomorrow, this time next week.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>At 8 pm tomorrow my cat <strong>will be begging</strong> for dinner. - <span>Завтра в 8 вечера мой кот будет выпрашивать ужин.</span></li>
+                                                                <li>This time next week he <strong>will be sleeping</strong> on the balcony in the sun. - <span>В это же время на следующей неделе он будет спать на балконе на солнце.</span></li>
+                                <li>Don't call me at 7, I <strong>will be washing</strong> the cat. - <span>Не звони мне в 7, я буду мыть кота.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="tense-group" data-group="perfect">
+                <h2 class="group-title">Perfect (Совершенные времена)</h2>
+                <div class="tenses-grid">
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">7 / Настоящее совершенное</span>
+                            <h3>Present Perfect</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + have/has + V3</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие завершилось, но результат важен сейчас.</p>
+                        <p class="markers"><strong>Маркеры:</strong> already, just, yet, ever, never, since, for.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>The cat <strong>has already eaten</strong> all his treats. - <span>Кот уже съел все свои вкусняшки.</span></li>
+                                <li>Oh no, he <strong>has scratched</strong> the new sofa! - <span>О нет, он поцарапал новый диван!</span></li>
+                                <li>I <strong>have never seen</strong> a cat that likes water so much. - <span>Я никогда не видела кота, который так любит воду.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">8 / Прошедшее совершенное</span>
+                            <h3>Past Perfect</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + had + V3</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие завершилось ДО другого действия в прошлом.</p>
+                        <p class="markers"><strong>Маркеры:</strong> by the time, before, after, already.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>By the time I returned, the cat <strong>had knocked</strong> over the flower pot. - <span>К тому времени как я вернулась, кот уже опрокинул цветочный горшок.</span></li>
+                                <li>He <strong>had hidden</strong> under the bed before the guests arrived. - <span>Он спрятался под кровать еще до того, как пришли гости.</span></li>
+                                <li>I realized that I <strong>had forgotten</strong> to close the kitchen door. - <span>Я поняла, что забыла закрыть дверь на кухню.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">9 / Будущее совершенное</span>
+                            <h3>Future Perfect</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + will have + V3</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие завершится ДО определенного момента в будущем.</p>
+                        <p class="markers"><strong>Маркеры:</strong> by tomorrow, by 5 pm, by the time.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>The cat <strong>will have finished</strong> his food by the time you get home. - <span>Кот уже доест свой корм к тому моменту, как ты придешь домой.</span></li>
+                                <li>By next month, our kitten <strong>will have grown</strong> into a big cat. - <span>К следующему месяцу наш котенок вырастет в большого кота.</span></li>
+                                <li>I <strong>will have cleaned</strong> the litter box before mom comes back. - <span>Я уберу лоток до того, как вернется мама.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="tense-group" data-group="perfect-continuous">
+                <h2 class="group-title">Perfect Continuous (Совершенные продолженные)</h2>
+                <div class="tenses-grid">
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">10 / Настоящее совершенное продолженное</span>
+                            <h3>Present Perfect Continuous</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + have/has been + V-ing</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие началось в прошлом и продолжается до сих пор.</p>
+                        <p class="markers"><strong>Маркеры:</strong> for, since, all day, lately.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>My cat <strong>has been staring</strong> at the wall for ten minutes. - <span>Мой кот пялится в стену уже десять минут.</span></li>
+                                <li>He <strong>has been sleeping</strong> on the windowsill since morning. - <span>Он спит на подоконнике с самого утра.</span></li>
+                                <li>Why is the floor wet? <strong>Has</strong> the cat <strong>been playing</strong> with his water bowl again? - <span>Почему пол мокрый? Кот опять играл со своей миской для воды?</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">11 / Прошедшее совершенное продолженное</span>
+                            <h3>Past Perfect Continuous</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + had been + V-ing</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие длилось до определенного момента в прошлом.</p>
+                        <p class="markers"><strong>Маркеры:</strong> for, since, before, when.</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>The cat <strong>had been meowing</strong> at the door for an hour before I woke up. - <span>Кот мяукал под дверью целый час, прежде чем я проснулась.</span></li>
+                                <li>His paws were dirty because he <strong>had been digging</strong> in the flower pot. - <span>Его лапы были грязными, потому что он копался в цветочном горшке.</span></li>
+                                <li>We <strong>had been looking</strong> for the kitten all evening before we found him in the closet. - <span>Мы искали котенка весь вечер, пока не нашли его в шкафу.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                    <article class="tense-card">
+                        <div class="tense-header">
+                            <span class="tense-badge">12 / Будущее совершенное продолженное</span>
+                            <h3>Future Perfect Continuous</h3>
+                        </div>
+                        <div class="formula-box"><strong>Формула:</strong> S + will have been + V-ing</div>
+                        <p class="tense-rule"><strong>Правило:</strong> действие будет длиться определенное время к моменту в будущем.</p>
+                        <p class="markers"><strong>Маркеры:</strong> for, by the time, by ... (time).</p>
+                        <div class="examples-list">
+                            <p class="examples-label">Примеры с котиками:</p>
+                            <ol>
+                                <li>By 6 pm, the cat <strong>will have been sleeping</strong> for five hours straight. - <span>К 6 вечера кот будет спать уже пять часов подряд.</span></li>
+                                <li>Next Tuesday, we <strong>will have been living</strong> with this cat for exactly one year. - <span>В следующий вторник будет ровно год, как мы живем с этим котом.</span></li>
+                                <li>By the time the vet arrives, I <strong>will have been trying</strong> to catch him for half an hour. - <span>К приезду ветеринара я буду пытаться поймать его уже полчаса.</span></li>
+                            </ol>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="summary-section" id="summary-table">
+                <h2 class="group-title centered">Сводная таблица всех 12 времен</h2>
+                <p class="summary-subtitle">Шпаргалка, чтобы быстро сравнить все формы на одном примере</p>
+
+                <div class="table-scroll">
+                                      <table class="tenses-matrix">
+                        <thead>
+                            <tr>
+                                <th class="corner-cell">Время / Аспект</th>
+                                <th class="col-simple">
+                                    <div class="th-title">Simple</div>
+                                    <div class="th-formula">V / V-ed / will V</div>
+                                    <div class="th-desc">Факт или регулярное действие</div>
+                                </th>
+                                <th class="col-continuous">
+                                    <div class="th-title">Continuous</div>
+                                    <div class="th-formula">be + V-ing</div>
+                                    <div class="th-desc">Процесс в конкретный момент</div>
+                                </th>
+                                <th class="col-perfect">
+                                    <div class="th-title">Perfect</div>
+                                    <div class="th-formula">have + V3</div>
+                                    <div class="th-desc">Результат к определенному моменту</div>
+                                </th>
+                                <th class="col-perf-cont">
+                                    <div class="th-title">Perfect Continuous</div>
+                                    <div class="th-formula">have been + V-ing</div>
+                                    <div class="th-desc">Длительность до момента</div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th class="row-past">
+                                    <div class="row-title">Past</div>
+                                    <div class="row-sub">Прошедшее</div>
+                                </th>
+                                <td class="cell-simple">
+                                    <div class="cell-ru">Я поел</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I ate</div>
+                                    <div class="cell-note">Завершенное действие в прошлом</div>
+                                </td>
+                                <td class="cell-continuous">
+                                    <div class="cell-ru">Я ел</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I was eating</div>
+                                    <div class="cell-note">Процесс в определенный момент прошлого</div>
+                                </td>
+                                <td class="cell-perfect">
+                                    <div class="cell-ru">Я уже поел к 5</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I had eaten</div>
+                                    <div class="cell-note">Завершилось до другого действия в прошлом</div>
+                                </td>
+                                <td class="cell-perf-cont">
+                                    <div class="cell-ru">Я ел 2 часа к 5</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I had been eating</div>
+                                    <div class="cell-note">Длилось до определенного момента в прошлом</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th class="row-present">
+                                    <div class="row-title">Present</div>
+                                    <div class="row-sub">Настоящее</div>
+                                </th>
+                                <td class="cell-simple">
+                                    <div class="cell-ru">Я ем</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I eat</div>
+                                    <div class="cell-note">Обычно, регулярно, каждый день</div>
+                                </td>
+                                <td class="cell-continuous">
+                                    <div class="cell-ru">Я ем сейчас</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I am eating</div>
+                                    <div class="cell-note">Прямо в момент речи</div>
+                                </td>
+                                <td class="cell-perfect">
+                                    <div class="cell-ru">Я уже поел</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I have eaten</div>
+                                    <div class="cell-note">Действие закончено, результат виден сейчас</div>
+                                </td>
+                                <td class="cell-perf-cont">
+                                    <div class="cell-ru">Я ем уже 2 часа</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I have been eating</div>
+                                    <div class="cell-note">Началось в прошлом и все еще идет</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th class="row-future">
+                                    <div class="row-title">Future</div>
+                                    <div class="row-sub">Будущее</div>
+                                </th>
+                                <td class="cell-simple">
+                                    <div class="cell-ru">Я поем</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I will eat</div>
+                                    <div class="cell-note">Просто факт в будущем</div>
+                                </td>
+                                <td class="cell-continuous">
+                                    <div class="cell-ru">Я буду есть в 5</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I will be eating</div>
+                                    <div class="cell-note">Процесс в конкретный момент будущего</div>
+                                </td>
+                                <td class="cell-perfect">
+                                    <div class="cell-ru">Я уже поем к 5</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I will have eaten</div>
+                                    <div class="cell-note">Завершится к определенному моменту</div>
+                                </td>
+                                <td class="cell-perf-cont">
+                                    <div class="cell-ru">Я буду есть 2 дня</div>
+                                    <img src="img/table-cat.png" alt="Котик" class="cell-cat">
+                                    <div class="cell-en">I will have been eating</div>
+                                    <div class="cell-note">Будет длиться к моменту в будущем</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bottom-cta">
+                <h3>Готов проверить себя?</h3>
+                <p>Пройди небольшой тест по временам, чтобы закрепить тему перед зачетом.</p>
+                <a href="test.html" class="btn btn-primary">Перейти к тесту</a>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <nav class="nav footer-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="tenses.html" class="nav-link">Времена</a></li>
+                    <li><a href="test.html" class="nav-link">Тест</a></li>
+                </ul>
+            </nav>
+            <p class="copyright">© 2026 Даша, 3 курс | Последнее обновление: декабрь 2026 | Материалы можно использовать в учебных целях со ссылкой на сайт.</p>
+        </div>
+    </footer>
+
+    <script>
+        var filterButtons = document.querySelectorAll('.filter-btn[data-filter]');
+        var tenseGroups = document.querySelectorAll('.tense-group');
+
+        for (var i = 0; i < filterButtons.length; i++) {
+            filterButtons[i].addEventListener('click', function() {
+                for (var j = 0; j < filterButtons.length; j++) {
+                    filterButtons[j].classList.remove('active');
+                }
+                this.classList.add('active');
+
+                var selected = this.getAttribute('data-filter');
+
+                for (var k = 0; k < tenseGroups.length; k++) {
+                    if (selected === 'all' || tenseGroups[k].getAttribute('data-group') === selected) {
+                        tenseGroups[k].style.display = 'block';
+                    } else {
+                        tenseGroups[k].style.display = 'none';
+                    }
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
